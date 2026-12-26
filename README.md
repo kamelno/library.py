@@ -1,70 +1,20 @@
-# Library Management System
+# Library Management — Python OOP Exercise
 
-A comprehensive library management system built with Python OOP for managing books, members, and borrowing operations.
+A proposed beginner exercise for modeling books, library members, and borrowing relationships.
 
-## Features
+> **Implementation status:** the tracked `library.py` file is empty. Catalog management, member registration, borrowing, returns, and quantity tracking are not implemented. This repository is not currently runnable.
 
-- ✓ Add and manage books
-- ✓ Register library members
-- ✓ Borrow and return books
-- ✓ Track available book quantities
-- ✓ View borrowed books by member
-- ✓ View all books in library
+## Intended learning goals
 
-## Requirements
+- Model books, members, and a library with clear class relationships.
+- Track available copies and borrowed items.
+- Validate borrowing and return operations.
+- Add tests for unavailable books, unknown members, and repeated returns.
 
-- Python 3.8+
+## Run and test
 
-## Installation
+There is currently no implementation to run and no test suite.
 
-```bash
-# Clone the repository
-git clone https://github.com/YOUR_USERNAME/library-management-system.git
-cd library-management-system
+## Suggested next steps
 
-# Run the program
-python library.py
-```
-
-## Usage
-
-```bash
-python library.py
-```
-
-Use the interactive menu to manage library operations.
-
-## Project Structure
-
-```
-library-management-system/
-├── library.py
-├── README.md
-└── .gitignore
-```
-
-## Example
-
-```
-1. Add book
-2. Register new member
-3. Borrow book
-4. Return book
-5. Show all books
-6. Show member's borrowed books
-7. Exit
-
-Choose (1-7): 1
-Book title: Python Basics
-Author: John Smith
-Quantity: 5
-Book added: Python Basics
-```
-
-## License
-
-MIT License
-
-## Author
-
-Your Name
+Implement the in-memory version first, then add tests before considering persistence. Document any limitations and avoid describing planned behavior as completed functionality.
